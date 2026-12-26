@@ -67,7 +67,7 @@
 - P1-02/03: تأیید می‌شود؛ اصلاحات امنیتی اعمال شد.
 - P1-04: تأیید می‌شود؛ نگهبان اصلاح شد.
 - P1-07/08: external دیتابیس جدا دارد؛ مستند و تست شد.
-- P1-12: نسخهٔ core و APK جدا اعلام می‌شود؛ APK فعلی 0.22.1 است.
+- P1-12: نسخهٔ core و APK جدا اعلام می‌شود؛ APK 0.24.0 (versionCode 36) ساخته شد و منتشر می‌شود.
 
 ## تست‌های اجراشده
 - Baseline: 1293 collected, 1274 passed, 19 failed.
@@ -75,6 +75,10 @@
 - Full suite بعد از همهٔ اصلاحات: اجرا خواهد شد.
 
 ## NOT_RUN
-- APK build: Android Gradle Plugin/JDK17/SDK34 در محیط موجود نیست.
 - تست گوشی واقعی و مدل 2B.
 - تست bridge با گوشی.
+
+## APK build (انجام شد)
+- JDK 17 Temurin + Android SDK 34 + Gradle 8.7 + AGP 8.5.2 در محیط نصب شد.
+- BUILD SUCCESSFUL. فایل: nova-0.24.0-debug.apk، 23333035 بایت، versionCode 36، versionName 0.24.0، امضای debug.
+- APK روی گوشی واقعی نصب و اجرا نشده است (NOT_RUN).
